@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:docs.manim.community)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
